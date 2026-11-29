@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tsuduri Exposure — About</title>
+  <meta name="description" content="Tsuduri Exposure is a personal tool used by the owner of the YouTube channel Tsuduri to upload videos and read channel statistics via the YouTube Data API.">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f6f7f9;
+      --fg: #1a1a1a;
+      --fg-muted: #5c6470;
+      --border: #e4e7eb;
+      --accent: #2563eb;
+      --radius: 12px;
+      --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.04);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --bg-soft: #161b22;
+        --fg: #e6edf3;
+        --fg-muted: #9198a1;
+        --border: #2a313c;
+        --accent: #4f8cff;
+        --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.3);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+      line-height: 1.7;
+      color: var(--fg);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    header { margin-bottom: 2rem; }
+    h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 .5rem; letter-spacing: -.01em; }
+    h1 .lang-ja { display: block; font-size: 1rem; font-weight: 500; margin-top: .3rem; color: var(--fg-muted); }
+    h2 { font-size: 1.05rem; margin: 2.5rem 0 1rem; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-muted); }
+    p { margin: .75rem 0; }
+    .lead { color: var(--fg-muted); margin: .75rem 0 0; }
+    .lang-ja { color: var(--fg-muted); font-size: .92em; margin-top: .25rem; }
+    .card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.25rem;
+      margin: .85rem 0;
+      box-shadow: var(--shadow);
+    }
+    a { color: var(--accent); }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--fg-muted); font-size: .85rem; }
+    footer a { color: var(--accent); }
+    footer p { margin: .35rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tsuduri Exposure
+      <span class="lang-ja" lang="ja">Tsuduri Exposure について</span>
+    </h1>
+    <p class="lead">A personal tool for publishing to the YouTube channel “Tsuduri”.</p>
+    <p class="lead lang-ja" lang="ja">YouTube チャンネル「綴」のための個人用ツールです。</p>
+  </header>
+
+  <h2>What this is</h2>
+  <p>Tsuduri Exposure is a small personal tool that uses the YouTube Data API v3 to upload videos to the YouTube channel <strong>Tsuduri</strong> (綴) and to read that channel's statistics.</p>
+  <p class="lang-ja" lang="ja">Tsuduri Exposure は、YouTube Data API v3 を使い、YouTube チャンネル「綴」へ動画をアップロードし、同チャンネルの統計を読み取るための小さな個人用ツールです。</p>
+
+  <h2>Who operates it</h2>
+  <p>The tool is operated by the owner of the channel, for that channel only. It is not a public service and has no other users.</p>
+  <p class="lang-ja" lang="ja">本ツールはチャンネルの所有者本人が、自分のチャンネルのためだけに運用しています。公開サービスではなく、他の利用者はいません。</p>
+
+  <div class="card">
+    <p><strong>Privacy policy:</strong> <a href="./privacy.html">How this tool handles data</a></p>
+    <p class="lang-ja" lang="ja">プライバシーポリシー: <a href="./privacy.html">データの取り扱いについて</a></p>
+  </div>
+
+  <footer>
+    <p>Contact: <a href="mailto:nomuraya.gorou@gmail.com">nomuraya.gorou@gmail.com</a></p>
+    <p class="lang-ja" lang="ja">連絡先: <a href="mailto:nomuraya.gorou@gmail.com">nomuraya.gorou@gmail.com</a></p>
+  </footer>
+</body>
+</html>
