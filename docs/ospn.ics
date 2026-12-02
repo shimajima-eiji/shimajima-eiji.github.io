@@ -17,7 +17,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/413782/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261204T180000
 DTEND;TZID=Asia/Tokyo:20261204T210000
 SUMMARY:12/4 OSC2026沖縄 前夜祭
@@ -50,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20270130T100000
 DTEND;TZID=Asia/Tokyo:20270130T180000
 SUMMARY:1/30 オープンソースカンファレンス2027 Osaka
@@ -111,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412354/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T203000
 SUMMARY:1/30 OSC大阪 懇親会
@@ -149,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261212T180000
 DTEND;TZID=Asia/Tokyo:20261212T200000
 SUMMARY:12/12 OSC福岡 懇親会
@@ -199,7 +199,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261212T100000
 DTEND;TZID=Asia/Tokyo:20261212T180000
 SUMMARY:12/12 オープンソースカンファレンス2026 Fukuoka
@@ -259,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T170000
 SUMMARY:12/5 Open Source Conference 2026 Okinawa
@@ -307,73 +307,74 @@ DESCRIPTION:開催日時: 2026/12/05 10:00 ～ 17:00<br />開催場所: 沖
  予定（申し込み順）</h3>\n<p>どこかのタイミングで、各
  セミナーのスケジュールを決定します。</p>\n<table>\n<thea
  d>\n<tr>\n<th>時間</th>\n<th>出展者</th>\n<th>タイトル</th>\n<th>
- 講師</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>11:00</td>\n<td>日本仮
- 想化技術株式会社</td>\n<td>脱VMware！Linux KVMで始める仮想
- 化環境構築超入門</td>\n<td>宮原 徹</td>\n</tr>\n<tr>\n<td>11:15
- </td>\n<td>日本PostgreSQLユーザー会</td>\n<td>pgvectorとCitusで
- 作るマルチモーダルRAG</td>\n<td>三谷 篤</td>\n</tr>\n<tr>\n<td
- >11:30</td>\n<td>Future Versatile Group/<a href="http://MyDNS.JP" rel="nof
- ollow">MyDNS.JP</a></td>\n<td>生成AIでシステム開発の話</td>\n<t
- d>T.Kabu</td>\n</tr>\n<tr>\n<td>11:45</td>\n<td>ランチタイム（11:45
- -13:00）</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>13:00</td>\n<td>OSC
-  山口</td>\n<td>OSC 山口収支報告</td>\n<td>山本 貴司</td>\n</t
- r>\n<tr>\n<td>13:15</td>\n<td>日本電気株式会社</td>\n<td>コント
- リビューターへの道、練習から実践へのステップ ― Kub
- ernetes Upstream Training Japanの挑戦</td>\n<td>武藤 周</td>\n</tr>\
- n<tr>\n<td>13:30</td>\n<td>日本NetBSDユーザーグループ</td>\n<td>
- NetBSDのご紹介</td>\n<td>蛯原 純</td>\n</tr>\n<tr>\n<td>13:45</td>\
- n<td>サイバートラスト株式会社</td>\n<td>AlmaLinux 目白押し
- 情報</td>\n<td>池田 宗広</td>\n</tr>\n<tr>\n<td>14:00</td>\n<td>オ
- ープンソースソフトウェア協会</td>\n<td>OSSAJの活動紹介
- とイベントPR</td>\n<td>おおがましゅうさく</td>\n</tr>\n<tr>\
- n<td>14:15</td>\n<td>宮崎産業経営大学</td>\n<td>ゼミでAI会社
- を構築する学習コンテンツの試作</td>\n<td>内田 保雄</td>
- \n</tr>\n<tr>\n<td>14:30</td>\n<td>あっきぃ</td>\n<td>ラズパイの
- 話かOSPN.jpのWebの話か</td>\n<td>あっきぃ</td>\n</tr>\n<tr>\n<td
- >14:45</td>\n<td>休憩</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>15:00
- </td>\n<td>琉球大学 知能情報コース</td>\n<td>大学の一学科
- における情報システムの自主更新 ～OSSでつくる教育・
- 研究基盤～</td>\n<td>調整中</td>\n</tr>\n<tr>\n<td>15:15</td>\n<td
- >琉球大学</td>\n<td>アリの油脂に対する嗜好性の系統的
- な探索</td>\n<td>上野 聖海</td>\n</tr>\n<tr>\n<td>15:30</td>\n<td>
- さくらインターネット</td>\n<td>OSSとEVPN/VXLANでつくるク
- ラウドネットワーク 〜ネットワークスイートの設計と
- 未来〜</td>\n<td>河野 竜也</td>\n</tr>\n<tr>\n<td>15:45</td>\n<td>
- 休憩</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>16:00</td>\n<td>ライ
- トニングトーク・閉会</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<t
- d>17:00</td>\n<td>退出</td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</ta
- ble>\n<h3>展示ブース一覧（申し込み順）<br></h3>\n<ul>\n<li>
- 日本仮想化技術株式会社</li>\n<li>オープンソースソフト
- ウェア協会</li>\n<li>日本PostgreSQLユーザー会</li>\n<li>さく
- らインターネット</li>\n<li>琉球大学</li>\n<li>Future Versatile
-  Group/<a href="http://MyDNS.JP" rel="nofollow">MyDNS.JP</a></li>\n<li>日
- 本NetBSDユーザーグループ</li>\n<li>あっきぃ</li>\n<li>琉球
- 大学知能情報コース</li>\n</ul>\n<h1>懇親会（19:00～）<br></
- h1>\n<p>終了後、19時より懇親会を開催します。</p>\n<p>申
- 込・詳細<br>\n会場：琉球酒場 ま～さんの家<br>\n沖縄県
- 那覇市松尾1-3-1 B1F<br>\n<a href="https://tabelog.com/okinawa/A4701/A
- 470101/47020197/" rel="nofollow">https://tabelog.com/okinawa/A4701/A470101
- /47020197/</a></p>\n<p>コース：【2時間飲放付】沖縄の贅沢
- を堪能♪【琉球贅沢コース】アグー豚しゃぶしゃぶ/島
- 刺し5種5000円 <br>\n<a href="https://tabelog.com/okinawa/A4701/A470101
- /47020197/party/303270856&lt\;br>" rel="nofollow">https://tabelog.com/okin
- awa/A4701/A470101/47020197/party/303270856<br></a>\n会費：一般 5000
- 円・学生 1000円<br>\n学生さん差額分のカンパをお願いし
- ます。</p>\n<h1>参加者荷物事前送付先</h1>\n<p>日時：12月4
- 日(金)「14:00～16:00」指定<br>\n住所：〒900-0029<br>\n　　　
- 那覇市旭町116-37 自治会館（4階：第4会議室）<br>\n宛名
- ：OSC沖縄（出展する団体名）<br>\n電話：098-862-8181<br></p>
- \n<p>バッテリーは中に入れないようにしてください。船
- 便扱いになって指定までに届かない恐れがあります。</
- p>\n\nhttps://ospn.connpass.com/event/406506/?utm_campaign=series_events&u
- tm_source=feed&utm_medium=atom
+ 講師</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>10:00</td>\n<td>ブース
+ 展示開始</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>11:00</td>\n<td>
+ 日本仮想化技術株式会社</td>\n<td>脱VMware！Linux KVMで始め
+ る仮想化環境構築超入門</td>\n<td>宮原 徹</td>\n</tr>\n<tr>\n
+ <td>11:15</td>\n<td>日本PostgreSQLユーザー会</td>\n<td>pgvectorとC
+ itusで作るマルチモーダルRAG</td>\n<td>三谷 篤</td>\n</tr>\n<t
+ r>\n<td>11:30</td>\n<td>Future Versatile Group/<a href="http://MyDNS.JP" r
+ el="nofollow">MyDNS.JP</a></td>\n<td>生成AIでシステム開発の話</
+ td>\n<td>T.Kabu</td>\n</tr>\n<tr>\n<td>11:45</td>\n<td>ランチタイム
+ （11:45-13:00）</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>13:00</td>\
+ n<td>OSC 山口</td>\n<td>OSC 山口収支報告</td>\n<td>山本 貴司</
+ td>\n</tr>\n<tr>\n<td>13:15</td>\n<td>日本電気株式会社</td>\n<td>
+ コントリビューターへの道、練習から実践へのステッ
+ プ ― Kubernetes Upstream Training Japanの挑戦</td>\n<td>武藤 周</
+ td>\n</tr>\n<tr>\n<td>13:30</td>\n<td>日本NetBSDユーザーグループ
+ </td>\n<td>NetBSDのご紹介</td>\n<td>蛯原 純</td>\n</tr>\n<tr>\n<td>
+ 13:45</td>\n<td>サイバートラスト株式会社</td>\n<td>AlmaLinux 
+ 目白押し情報</td>\n<td>池田 宗広</td>\n</tr>\n<tr>\n<td>14:00</t
+ d>\n<td>オープンソースソフトウェア協会</td>\n<td>OSSAJの
+ 活動紹介とイベントPR</td>\n<td>おおがましゅうさく</td>\n
+ </tr>\n<tr>\n<td>14:15</td>\n<td>宮崎産業経営大学</td>\n<td>ゼミ
+ でAI会社を構築する学習コンテンツの試作</td>\n<td>内田 
+ 保雄</td>\n</tr>\n<tr>\n<td>14:30</td>\n<td>あっきぃ</td>\n<td>ラ
+ ズパイの話かOSPN.jpのWebの話か</td>\n<td>あっきぃ</td>\n</tr
+ >\n<tr>\n<td>14:45</td>\n<td>休憩</td>\n<td></td>\n<td></td>\n</tr>\n<tr
+ >\n<td>15:00</td>\n<td>琉球大学 知能情報コース</td>\n<td>大学
+ の一学科における情報システムの自主更新 ～OSSでつく
+ る教育・研究基盤～</td>\n<td>調整中</td>\n</tr>\n<tr>\n<td>15:
+ 15</td>\n<td>琉球大学</td>\n<td>アリの油脂に対する嗜好性
+ の系統的な探索</td>\n<td>上野 聖海</td>\n</tr>\n<tr>\n<td>15:30
+ </td>\n<td>さくらインターネット</td>\n<td>OSSとEVPN/VXLANでつ
+ くるクラウドネットワーク 〜ネットワークスイートの
+ 設計と未来〜</td>\n<td>河野 竜也</td>\n</tr>\n<tr>\n<td>15:45</t
+ d>\n<td>休憩</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>16:00</td>\n<t
+ d>ライトニングトーク・閉会</td>\n<td></td>\n<td></td>\n</tr>\n
+ <tr>\n<td>17:00</td>\n<td>退出</td>\n<td></td>\n<td></td>\n</tr>\n</tbod
+ y>\n</table>\n<h3>展示ブース一覧（申し込み順）<br></h3>\n<ul
+ >\n<li>日本仮想化技術株式会社</li>\n<li>オープンソース
+ ソフトウェア協会</li>\n<li>日本PostgreSQLユーザー会</li>\n<
+ li>さくらインターネット</li>\n<li>琉球大学</li>\n<li>Future 
+ Versatile Group/<a href="http://MyDNS.JP" rel="nofollow">MyDNS.JP</a></li>
+ \n<li>日本NetBSDユーザーグループ</li>\n<li>あっきぃ</li>\n<l
+ i>琉球大学知能情報コース</li>\n</ul>\n<h1>懇親会（19:00～
+ ）<br></h1>\n<p>終了後、19時より懇親会を開催します。</p>
+ \n<p>申込・詳細<br>\n会場：琉球酒場 ま～さんの家<br>\n
+ 沖縄県那覇市松尾1-3-1 B1F<br>\n<a href="https://tabelog.com/okinaw
+ a/A4701/A470101/47020197/" rel="nofollow">https://tabelog.com/okinawa/A470
+ 1/A470101/47020197/</a></p>\n<p>コース：【2時間飲放付】沖縄
+ の贅沢を堪能♪【琉球贅沢コース】アグー豚しゃぶし
+ ゃぶ/島刺し5種5000円 <br>\n<a href="https://tabelog.com/okinawa/A47
+ 01/A470101/47020197/party/303270856&lt\;br>" rel="nofollow">https://tabelo
+ g.com/okinawa/A4701/A470101/47020197/party/303270856<br></a>\n会費：一
+ 般 5000円・学生 1000円<br>\n学生さん差額分のカンパをお
+ 願いします。</p>\n<h1>参加者荷物事前送付先</h1>\n<p>日時
+ ：12月4日(金)「14:00～16:00」指定<br>\n住所：〒900-0029<br>\n
+ 　　　那覇市旭町116-37 自治会館（4階：第4会議室）<br>\
+ n宛名：OSC沖縄（出展する団体名）<br>\n電話：098-862-8181<
+ br></p>\n<p>バッテリーは中に入れないようにしてくださ
+ い。船便扱いになって指定までに届かない恐れがあり
+ ます。</p>\n\nhttps://ospn.connpass.com/event/406506/?utm_campaign=seri
+ es_events&utm_source=feed&utm_medium=atom
 URL:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/405290/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261122T190000
 DTEND;TZID=Asia/Tokyo:20261122T220000
 SUMMARY:2026/11/22 OSC2026 Yamaguchi 懇親会
@@ -419,7 +420,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261122T104500
 DTEND;TZID=Asia/Tokyo:20261122T170000
 SUMMARY:2026/11/22 Open Source Conference 2026 Yamaguchi
@@ -1001,7 +1002,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/403624/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261017T173000
 DTEND;TZID=Asia/Tokyo:20261017T193000
 SUMMARY:10/17 OSC東京Fall（浅草） 懇親会
@@ -1051,7 +1052,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398562/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261201T154419Z
+DTSTAMP:20261202T211747Z
 DTSTART;TZID=Asia/Tokyo:20261121T103000
 DTEND;TZID=Asia/Tokyo:20261121T170000
 SUMMARY:11/21 Open Source Conference 2026 Nagaoka
