@@ -15,9 +15,77 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:https://ospn.connpass.com/event/414883/?utm_campaign=series_events&utm_
+ source=feed&utm_medium=atom
+DTSTAMP:20261205T072111Z
+DTSTART;TZID=Asia/Tokyo:20261204T115929
+DTEND;TZID=Asia/Tokyo:20261204T125929
+SUMMARY:オープンソースカンファレンス2027 Tokyo/Spring
+DESCRIPTION:開催日時: 2027/02/19 10:00 ～ 2027/02/20 17:30<br />開催
+ 場所: 〒154-8525 東京都世田谷区駒沢１丁目２３−１（駒
+ 沢キャンパス 種月館）<br /><br /><h1>オープンソースカン
+ ファレンス2027 Tokyo/Spring開催のご案内</h1>\n<p>オープン
+ ソースソフトウェア（OSS）は、世界中の人たちと一緒
+ に作品をつくるようなコンピュータプログラムです。
+ ソースコード（中身）がすべて公開されていて、誰で
+ も自由に使え、自分のアイデアを入れてアップグレー
+ ドすることもできます。 OSSに関わるのに、特別な資格
+ や経験は必要ありません。国境を越えて仲間ができた
+ り、自分のつくったものが世界のユーザーに届いたり
+ 、将来のキャリアにつながるスキルが身に付いたりし
+ ます。たとえば、ゲームクリエイター、アプリ開発者
+ 、Webデザイナー、エンジニアなど、IT分野の多くの仕事
+ でOSSが使われています。</p>\n<p>普段使っている 地図ア
+ プリ、動画配信サービス、SNS、スマホゲーム の裏側に
+ もOSSが活躍しています。オープンソースカンファレン
+ ス(OSC)は、そんなOSSの世界を「見て・話して・参加でき
+ る」イベントです。好きなことから始めて、世界レベ
+ ルのプロジェクトに参加できる、そんなチャンスがOSS
+ には広がっています。</p>\n<p>皆さんのご参加をお待ち
+ しております。</p>\n<h2>イベント参加登録について</h2>\n
+ <p>ご来場予定の方は、参加登録をお願いします。<br>\n
+ システム上、当イベントの参加登録ができない場合（
+ 他のイベントにも参加申し込み済みなど）、<br>\n登録
+ なしでご来場ください。（当イベントは重複参加を許
+ 可で設定しています）</p>\n\n\n<h2>出展者(団体)募集中で
+ す！（1/8締切）</h2>\n<p>セミナー発表、展示ブース出展
+ 希望者は、公式サイトの「お問い合わせフォーム」に
+ てご連絡ください。<br>\n申込ファイルをお送りいたし
+ ます。<br>\n<a href="https://event.ospn.jp/osc2027-spring/" rel="nofoll
+ ow">https://event.ospn.jp/osc2027-spring/</a></p>\n<p>1）団体(企業)
+ 名<br>\n2）団体(企業)URL<br>\n※企業出展の場合は協賛を
+ お願いしております<br></p>\n<h2>開催概要</h2>\n<p><b>日時</
+ b><br>\n2月19日(金) 10:00-18:00（展示は11:00-17:30）<br>\n2月20
+ 日(土) 10:00-17:30（展示は10:00-16:00）<br></p>\n<p><b>会場</b><b
+ r>\n駒澤大学 駒沢キャンパス 種月館(3号館) [2F]<br>\n<a hre
+ f="https://www.komazawa-u.ac.jp/access/" rel="nofollow">https://www.komaza
+ wa-u.ac.jp/access/</a> <br>\n(駒沢大学駅から徒歩10分)<br>\n※
+ 北門は閉まっていますので、正門からお越しください</
+ p>\n<p><b>OSC2027 Tokyo/Spring公式サイト</b><br>\n<a href="https://ev
+ ent.ospn.jp/osc2027-spring/" rel="nofollow">https://event.ospn.jp/osc2027-
+ spring/</a>　</p>\n<p><b>開催形式</b><br>\nリアル会場でのセ
+ ミナー、展示ブース</p>\n<h1>セミナータイムテーブル</h1
+ >\n<p>1日目(2/19-金) <br>\n準備中</p>\n<p>2日目(2/20-土)<br>\n順
+ 位中</p>\n<h1>展示ブース</h1>\n<ul>\n<li><a href="https://event.osp
+ n.jp/osc2027-spring/exhibit" rel="nofollow">展示ブースの一覧と展
+ 示内容</a><br>\n<br></li>\n<li>展示ブースの配置図(PDF) <br>\n
+ 準備中</li>\n</ul>\n\n\n<h1>懇親会のご案内</h1>\n<p>2日目終
+ 了後に大学内で懇親会を行います。ぜひご参加くださ
+ い。<br>\n申し込みページ準備中</p>\n<h1>属性アンケート
+ ご協力のお願い</h1>\n<p>connpassご登録時に、年代、職種
+ 、お住まいの地域、OSC参加歴、参加目的、参加コメン
+ トなど簡単なアンケートへのご入力をお願いしていま
+ す。集計結果はイベント開催後にスポンサー、出展者
+ にし提供するとともに、イベントの運営に役立ててい
+ ます。</p>\n\nhttps://ospn.connpass.com/event/414883/?utm_campaign=seri
+ es_events&utm_source=feed&utm_medium=atom
+URL:https://ospn.connpass.com/event/414883/?utm_campaign=series_events&utm_
+ source=feed&utm_medium=atom
+END:VEVENT
+BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/413782/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261204T180000
 DTEND;TZID=Asia/Tokyo:20261204T210000
 SUMMARY:12/4 OSC2026沖縄 前夜祭
@@ -50,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20270130T100000
 DTEND;TZID=Asia/Tokyo:20270130T180000
 SUMMARY:1/30 オープンソースカンファレンス2027 Osaka
@@ -111,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412354/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T203000
 SUMMARY:1/30 OSC大阪 懇親会
@@ -149,57 +217,62 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261212T180000
 DTEND;TZID=Asia/Tokyo:20261212T200000
 SUMMARY:12/12 OSC福岡 懇親会
 DESCRIPTION:開催日時: 2026/12/12 18:00 ～ 20:00<br />開催場所: 福
  岡県福岡市城南区七隈8-19-1 福岡大学 中央図書館1階 (マ
- スターズカフェ 福岡大学店)<br /><br /><h2>OSC福岡 終了後
- に大学内のカフェレストランで懇親会を開催します！</
- h2>\n<p>出展者、講演者、来場者の皆さんで楽しんでいた
- だける懇親会です。お気軽にご参加ください。<br>\n★
- 地酒、焼酎などのアルコール類、持ち込み可能です！
- 預かり冷蔵も可能<br>\n<br>\nご案内（必ずお読みくださ
- い）<br>\n・ 参加される方は事前申込をお願いします。<
- br>\n・お支払いは<b>現金のみ可能</b>です（キャッシュ
- レス決済は対応していません）。<br>\n・当日15:30までに
- OSC受付にてお支払いください。<br>\n・都合がつかなく
- なった方は、速やかにキャンセルをお願いします。<br><
- /p>\n<h2>会場</h2>\n<p>マスターズカフェ 福岡大学店（中央
- 図書館棟 1F ）<br>\nOSCのイベント会場(A棟）から近くの
- 中央図書館の建物に移動します (<a href="https://www.fukuoka-u
- .ac.jp/pdf/aboutus/facilities/202606_campusmap_ja.pdf" rel="nofollow">学
- 内マップ</a>)<br></p>\n<p><br></p>\n<h2>会費</h2>\n<ul>\n<li>一般 
- 5\,000円（税込、領収書出ます）</li>\n<li>学生 1\,000円（
- 税込）※支払いの際、学生証を提示してください。（
- 社会人学生は一般参加になります）<br></li>\n</ul>\n<p>※
- 一般参加の会費は学生参加費の一部負担金(約800円)が含
- まれます。ご理解とご協力をお願いいたします。<br>\n
- ※学生参加が少なかった場合は、他の開催の学生サポ
- ートに活用させていただきます。</p>\n<h2>内容</h2>\n<ul>\n
- <li>立食形式／料理＋ドリンク（ビール他、ソフトドリ
- ンク）<br></li>\n<li>飲み放題(90分)<br></li>\n</ul>\n\n<p><br></p>
- \n<h2>支払場所</h2>\n<ul>\n<li>OSC受付にて「15:30」までにお
- 支払いください。参加証をお渡しします。</li>\n<li>なる
- べくお釣りがでないようにお願いいたします。<br></li>\n
- <li>懇親会会場では支払受付できません。</li>\n</ul>\n<h2>O
- SC福岡のイベント参加登録もお願いします</h2>\n<p>OSC福
- 岡(connpass) <a href="https://ospn.connpass.com/event/407897/" rel="nofol
- low">https://ospn.connpass.com/event/407897/</a>\n<br>\n展示ブース一
- 覧 <a href="https://event.ospn.jp/osc2026-fukuoka/exhibit" rel="nofollow"
- >https://event.ospn.jp/osc2026-fukuoka/exhibit</a>\n<br>\nセミナータ
- イムテーブル \n<a href="https://event.ospn.jp/osc2026-fukuoka/sessio
- n" rel="nofollow">https://event.ospn.jp/osc2026-fukuoka/session</a></p>\n\
- nhttps://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_so
- urce=feed&utm_medium=atom
+ スターズカフェ 福岡大学店)<br /><br /><h2>12/4(金)12:00時点
+ の人数で一旦締め切っています</h2>\n<p>キャンセル待ち
+ （補欠）でのお申し込みは可能です。当日までに繰り
+ 上がっているか確認をお願いします。<br>\n（参加枠が
+ 増やせる可能性もありますので希望者は、補欠でのお
+ 申し込みをお願いします）</p>\n<h2>OSC福岡 終了後に大学
+ 内のカフェレストランで懇親会を開催します！</h2>\n<p>
+ 出展者、講演者、来場者の皆さんで楽しんでいただけ
+ る懇親会です。お気軽にご参加ください。<br>\n★地酒
+ 、焼酎などのアルコール類、持ち込み可能です！預か
+ り冷蔵も可能<br>\n<br>\nご案内（必ずお読みください）<b
+ r>\n・ 参加される方は事前申込をお願いします。<br>\n・
+ お支払いは<b>現金のみ可能</b>です（キャッシュレス決
+ 済は対応していません）。<br>\n・当日15:30までにOSC受付
+ にてお支払いください。<br>\n・都合がつかなくなった
+ 方は、速やかにキャンセルをお願いします。<br></p>\n<h2>
+ 会場</h2>\n<p>マスターズカフェ 福岡大学店（中央図書館
+ 棟 1F ）<br>\nOSCのイベント会場(A棟）から近くの中央図
+ 書館の建物に移動します (<a href="https://www.fukuoka-u.ac.jp/pd
+ f/aboutus/facilities/202606_campusmap_ja.pdf" rel="nofollow">学内マッ
+ プ</a>)<br></p>\n<p><br></p>\n<h2>会費</h2>\n<ul>\n<li>一般 5\,000円
+ （税込、領収書出ます）</li>\n<li>学生 1\,000円（税込）
+ ※支払いの際、学生証を提示してください。（社会人
+ 学生は一般参加になります）<br></li>\n</ul>\n<p>※一般参
+ 加の会費は学生参加費の一部負担金(約800円)が含まれま
+ す。ご理解とご協力をお願いいたします。<br>\n※学生
+ 参加が少なかった場合は、他の開催の学生サポートに
+ 活用させていただきます。</p>\n<h2>内容</h2>\n<ul>\n<li>立
+ 食形式／料理＋ドリンク（ビール他、ソフトドリンク
+ ）<br></li>\n<li>飲み放題(90分)<br></li>\n</ul>\n\n<p><br></p>\n<h2>
+ 支払場所</h2>\n<ul>\n<li>OSC受付にて「15:30」までにお支払
+ いください。参加証をお渡しします。</li>\n<li>なるべく
+ お釣りがでないようにお願いいたします。<br></li>\n<li>
+ 懇親会会場では支払受付できません。</li>\n</ul>\n<h2>OSC
+ 福岡のイベント参加登録もお願いします</h2>\n<p>OSC福岡(
+ connpass) <a href="https://ospn.connpass.com/event/407897/" rel="nofollow"
+ >https://ospn.connpass.com/event/407897/</a>\n<br>\n展示ブース一覧 
+ <a href="https://event.ospn.jp/osc2026-fukuoka/exhibit" rel="nofollow">htt
+ ps://event.ospn.jp/osc2026-fukuoka/exhibit</a>\n<br>\nセミナータイ
+ ムテーブル \n<a href="https://event.ospn.jp/osc2026-fukuoka/session" 
+ rel="nofollow">https://event.ospn.jp/osc2026-fukuoka/session</a></p>\n\nht
+ tps://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_sourc
+ e=feed&utm_medium=atom
 URL:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261212T100000
 DTEND;TZID=Asia/Tokyo:20261212T180000
 SUMMARY:12/12 オープンソースカンファレンス2026 Fukuoka
@@ -259,7 +332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T170000
 SUMMARY:12/5 Open Source Conference 2026 Okinawa
@@ -340,7 +413,7 @@ DESCRIPTION:開催日時: 2026/12/05 10:00 ～ 17:00<br />開催場所: 沖
  </td>\n<td>さくらインターネット</td>\n<td>OSSとEVPN/VXLANでつ
  くるクラウドネットワーク 〜ネットワークスイートの
  設計と未来〜</td>\n<td>河野 竜也</td>\n</tr>\n<tr>\n<td>15:45</t
- d>\n<td>休憩</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>16:00</td>\n<t
+ d>\n<td>休憩</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>16:15</td>\n<t
  d>ライトニングトーク・閉会</td>\n<td></td>\n<td></td>\n</tr>\n
  <tr>\n<td>17:00</td>\n<td>退出</td>\n<td></td>\n<td></td>\n</tr>\n</tbod
  y>\n</table>\n<h3>展示ブース一覧（申し込み順）<br></h3>\n<ul
@@ -375,7 +448,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/405290/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261122T190000
 DTEND;TZID=Asia/Tokyo:20261122T220000
 SUMMARY:2026/11/22 OSC2026 Yamaguchi 懇親会
@@ -421,7 +494,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261122T104500
 DTEND;TZID=Asia/Tokyo:20261122T170000
 SUMMARY:2026/11/22 Open Source Conference 2026 Yamaguchi
@@ -1003,7 +1076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/403624/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
+DTSTAMP:20261205T072111Z
 DTSTART;TZID=Asia/Tokyo:20261017T173000
 DTEND;TZID=Asia/Tokyo:20261017T193000
 SUMMARY:10/17 OSC東京Fall（浅草） 懇親会
@@ -1048,107 +1121,6 @@ DESCRIPTION:開催日時: 2026/10/17 17:30 ～ 19:30<br />開催場所: 東
  hibit</a></p>\n\nhttps://ospn.connpass.com/event/403624/?utm_campaign=seri
  es_events&utm_source=feed&utm_medium=atom
 URL:https://ospn.connpass.com/event/403624/?utm_campaign=series_events&utm_
- source=feed&utm_medium=atom
-END:VEVENT
-BEGIN:VEVENT
-UID:https://ospn.connpass.com/event/398562/?utm_campaign=series_events&utm_
- source=feed&utm_medium=atom
-DTSTAMP:20261204T005143Z
-DTSTART;TZID=Asia/Tokyo:20261121T103000
-DTEND;TZID=Asia/Tokyo:20261121T170000
-SUMMARY:11/21 Open Source Conference 2026 Nagaoka
-DESCRIPTION:開催日時: 2026/11/21 10:30 ～ 17:00<br />開催場所: 新
- 潟県長岡市大手通2丁目3番地10<br /><br /><h1>会場のご案内
- </h1>\n<p>展示会場は5Fの奥になります。エレベーター、
- エスカレーターで5Fに来た後、奥の方にスタジオABがあ
- ります。</p>\n<p>午後からはセミナーが開始になります
- 。4Fに受付を設置しますので、エレベーター、エスカレ
- ーターで4Fまでお越しください。</p>\n<h1>OSC2026 Nagaokaを
- 開催します！</h1>\n<p>オープンソースカンファレンスは
- 全国各地で開催されている、オープンソースおよび地
- 域コミュニティの文化祭です。セミナーおよびブース
- 展示で日頃の活動について発表、情報交換を行う集ま
- りです。<br>\n今年は、OSCを新潟県で開催してから20周年
- 記念のオープンソースカンファレンスです。<br>\n<br>\n
- 皆様、是非ご参加ください。<br></p>\n<h2>OSC2026 Nagaoka開催
- のご案内</h2>\n<p>今年のOSC長岡は、会場でリアル開催す
- ることになりました。<br>\nたくさんのご参加をお待ち
- しています。</p>\n<h2>感染症予防対策へのご協力のお願
- い</h2>\n<p><br>\n・当日の体温が37.5度以上の方は入場がで
- きません。<br>\n・感染疑い（発熱、喉痛、咳など）が
- ある場合、体調がすぐれない場合のご参加は、ご遠慮
- ください。<br>\n・マスク着用は個人の判断にお任せし
- ます<br></p>\n<h1>開催概要</h1>\n<p>日程：2026年11月21日(土) 
- <br>\n　　　・展示：10:30-17:00<br>\n　　　・セミナー　13:
- 00-17:00<br>\n※プログラムによって開催時間が変更になる
- 場合があります。<br>\n<br>\n会場：米百俵プレイス ミラ
- イエ長岡　4F\,5F　ミライエステップ及びスタジオAB<br>\n
- 〒940-0062 新潟県長岡市大手通2丁目3番地10<br>\n会場への
- アクセスは<a href="https://miraie-nagaoka.jp/user-guide/" rel="nofoll
- ow">こちら</a>を参照して下さい．<br>\n<br>\n費用：無料<br
- >\n<br>\n内容：オープンソースに関する最新情報の提供<b
- r>\n・展示 - オープンソースコミュニティ、企業・団体
- による展示<br>\n・セミナー - オープンソースの最新情
- 報を提供<br>\n<br>\n主催：オープンソースカンファレン
- ス実行委員会<br>\n<br>\n企画運営：株式会社びぎねっと<b
- r></p>\n<h1>セミナー発表者、ブース出展申し込み【募集
- 終了】</h1>\n<p>セミナーの発表およびブース出展の申込
- は<a href="https://forms.gle/tGCWB5mMed5fWVjQ8" rel="nofollow">申し込
- みフォーム</a>からお願いします。<br>\nセミナー（15分
- ）およびライトニングトーク（5分）での発表希望の方
- は、それぞれの枠で参加お申し込みください。<br>\n別
- 途、OSC Nagaoka 事務局より詳細をご案内いたします。<br>\
- n締切は 10/31(土)です<br></p>\n<p><br>\n発表希望の方はあわ
- せてSlackの方にもご参加ください。当日に関する連絡事
- 項等はSlackにて行います。</p>\n<p>OSPN Slack<br>\n<a href="https
- ://bit.ly/ospn_slack" rel="nofollow">https://bit.ly/ospn_slack</a>　（
- チャンネル→ #niigata）</p>\n<h1>タイムテーブル</h1>\n<h2>13
- :05～13:10</h2>\n<h4>開会挨拶</h4>\n<h2>13:10～13:25</h2>\n<h4>雪
- 国長岡の道路と消雪パイプを支えるIoT監視</h4>\n<p>新潟
- オープンソース協会 / 神田　英一朗</p>\n<h2>13:25～13:40</h
- 2>\n<h4>ソフトウェアとハードウェアを組み合わせて安全
- に"鍵"を管理をしよう！</h4>\n<p>NTT オープンソースソフ
- トウェアセンタ / 中山 翔太</p>\n<h2>13:40～13:55</h2>\n<h4>(
- 最近)変わってるMySQL</h4>\n<p>日本MySQLユーザ会(MyNA) / 坂
- 井 恵</p>\n<h2>13:55～14:10</h2>\n<h4>空間を「撮る」時代へ 
- ― 3Dキャプチャと3DGS入門</h4>\n<p>3DGS・デジタルツイン
- 研究会（仮称） / 坂井 恵</p>\n<h2>14:10〜14:40</h2>\n<h4>休憩
- </h4>\n<h2>14:40～14:55</h2>\n<h4>PostgreSQLとClaudeDesktopで財務シ
- ステムを作ってみた。</h4>\n<p>日本PostgreSQLユーザ会 / 多
- 度 純一</p>\n<h2>14:55〜15:10</h2>\n<h4>今日から始めるローカ
- ルAI開発入門</h4>\n<p>日本仮想化技術株式会社 / 宮原 徹<
- /p>\n<h2>15:10〜15:25</h2>\n<h4>CMSは今、選び方が変わる ― AI
- 時代に生き残るWeb基盤とは</h4>\n<p>baserCMSユーザー会 / 
- 江頭竜二</p>\n<h2>15:25〜16:00</h2>\n<h4>休憩</h4>\n<h2>16:00～16:
- 15</h2>\n<h4>Kafkaの次に来る？Apache Flussで変わるリアルタ
- イムデータ基盤</h4>\n<p>株式会社NTTデータ / 渋谷 亮佑</p
- >\n<h2>16:15～16:30</h2>\n<h4>NetBSDのご紹介</h4>\n<p>日本NetBSDユ
- ーザーグループ / 蛯原　純</p>\n<h2>16:30〜16:45</h2>\n<h3>Secu
- re by Default — OpenBSDと河豚板がお送りする「他にはない
- 安全・安心」</h3>\n<p>Echigo BSD Users Group (EBUG) / 川俣 吉広<
- /p>\n<h2>16:45〜17:00</h2>\n<h3>「アラートくん」生成AIで作っ
- たAndroidアプリの紹介</h3>\n<p>Future Versatile Group/<a href="http
- ://MyDNS.JP" rel="nofollow">MyDNS.JP</a> / T.Kabu\n<br></p>\n<h3>展示ブ
- ース一覧<br></h3>\n<ul>\n<li>日本NetBSDユーザーグループ<br><
- /li>\n<li>プリザンター Users Group<br></li>\n<li>オープンソー
- スソフトウェア協会<br></li>\n<li>日本PostgreSQLユーザ会<br>
- </li>\n<li>日本仮想化技術株式会社<br></li>\n<li>小江戸らぐ
- <br></li>\n<li>新潟オープンソース協会<br></li>\n<li>プリザ
- ンター Users Community<br></li>\n<li>Future Versatile Group/<a href="ht
- tp://MyDNS.JP" rel="nofollow">MyDNS.JP</a><br></li>\n<li>Echigo BSD Users 
- Group (EBUG)<br></li>\n<li>3DGS・デジタルツイン研究会（仮称
- ）<br></li>\n<li>日本MySQLユーザ会(MyNA)<br></li>\n<li>日本AlmaLi
- nuxユーザー会/サイバートラスト株式会社<br></li>\n<li>TECH
- ☆TECH<br></li>\n<li>OPNsense研究同好会<br></li>\n<li>baserCMSユー
- ザー会<br></li>\n</ul>\n<p><br></p>\n<h1>懇親会（18:00〜20:30）<b
- r></h1>\n<p>ミライエ長岡　5F　スタジオAB<br>\n申込は以下
- のURLからお願いします。\n<a href="https://connpass.com/event/403
- 738/" rel="nofollow">https://connpass.com/event/403738/</a></p>\n<h1>参
- 加者荷物事前送付先<br></h1>\n<p>株式会社KCS<br>\n940-2145　
- 新潟県長岡市青葉台3-19-2<br>\nTEL:0258-47-4861<br>\n※１１月
- １９日木曜必着</p>\n\nhttps://ospn.connpass.com/event/398562/?utm_c
- ampaign=series_events&utm_source=feed&utm_medium=atom
-URL:https://ospn.connpass.com/event/398562/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 END:VCALENDAR
