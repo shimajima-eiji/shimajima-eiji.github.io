@@ -17,7 +17,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/414883/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261204T115929
 DTEND;TZID=Asia/Tokyo:20261204T125929
 SUMMARY:オープンソースカンファレンス2027 Tokyo/Spring
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/413782/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261204T180000
 DTEND;TZID=Asia/Tokyo:20261204T210000
 SUMMARY:12/4 OSC2026沖縄 前夜祭
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20270130T100000
 DTEND;TZID=Asia/Tokyo:20270130T180000
 SUMMARY:1/30 オープンソースカンファレンス2027 Osaka
@@ -179,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412354/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T203000
 SUMMARY:1/30 OSC大阪 懇親会
@@ -217,60 +217,61 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261212T180000
 DTEND;TZID=Asia/Tokyo:20261212T200000
 SUMMARY:12/12 OSC福岡 懇親会
 DESCRIPTION:開催日時: 2026/12/12 18:00 ～ 20:00<br />開催場所: 福
  岡県福岡市城南区七隈8-19-1 福岡大学 中央図書館1階 (マ
- スターズカフェ 福岡大学店)<br /><br /><h2>connpassでの申し
- 込みを締め切りました</h2>\n<p>ご参加を希望される方は
- 当日受付でお声がけください。<br>\n参加できなくなっ
- た場合は、connpassでのキャンセルをお願いします。</p>\n
- <h2>OSC福岡 終了後に大学内のカフェレストランで懇親会
- を開催します！</h2>\n<p>出展者、講演者、来場者の皆さ
- んで楽しんでいただける懇親会です。お気軽にご参加
- ください。<br>\n★地酒、焼酎などのアルコール類、持
- ち込み可能です！預かり冷蔵も可能<br>\n<br>\nご案内（
- 必ずお読みください）<br>\n・ 参加される方は事前申込
- をお願いします。<br>\n・お支払いは<b>現金のみ可能</b>
- です（キャッシュレス決済は対応していません）。<br>\
- n・当日15:30までにOSC受付にてお支払いください。<br>\n
- ・都合がつかなくなった方は、速やかにキャンセルを
- お願いします。<br></p>\n<h2>会場</h2>\n<p>マスターズカフ
- ェ 福岡大学店（中央図書館棟 1F ）<br>\nOSCのイベント会
- 場(A棟）から近くの中央図書館の建物に移動します (<a h
- ref="https://www.fukuoka-u.ac.jp/pdf/aboutus/facilities/202606_campusmap_j
- a.pdf" rel="nofollow">学内マップ</a>)<br></p>\n<p><br></p>\n<h2>会
- 費</h2>\n<ul>\n<li>一般 5\,000円（税込、領収書出ます）</li>
- \n<li>学生 1\,000円（税込）※支払いの際、学生証を提示
- してください。（社会人学生は一般参加になります）<b
- r></li>\n</ul>\n<p>※一般参加の会費は学生参加費の一部負
- 担金(約800円)が含まれます。ご理解とご協力をお願いい
- たします。<br>\n※学生参加が少なかった場合は、他の
- 開催の学生サポートに活用させていただきます。</p>\n<h
- 2>内容</h2>\n<ul>\n<li>立食形式／料理＋ドリンク（ビール
- 他、ソフトドリンク）<br></li>\n<li>飲み放題(90分)<br></li>\
- n</ul>\n\n<p><br></p>\n<h2>支払場所</h2>\n<ul>\n<li>OSC受付にて「
- 15:30」までにお支払いください。参加証をお渡しします
- 。</li>\n<li>なるべくお釣りがでないようにお願いいたし
- ます。<br></li>\n<li>懇親会会場では支払受付できません
- 。</li>\n</ul>\n<h2>OSC福岡のイベント参加登録もお願いし
- ます</h2>\n<p>OSC福岡(connpass) <a href="https://ospn.connpass.com/eve
- nt/407897/" rel="nofollow">https://ospn.connpass.com/event/407897/</a>\n<b
- r>\n展示ブース一覧 <a href="https://event.ospn.jp/osc2026-fukuoka/e
- xhibit" rel="nofollow">https://event.ospn.jp/osc2026-fukuoka/exhibit</a>\n
- <br>\nセミナータイムテーブル \n<a href="https://event.ospn.jp/o
- sc2026-fukuoka/session" rel="nofollow">https://event.ospn.jp/osc2026-fukuo
- ka/session</a></p>\n\nhttps://ospn.connpass.com/event/407899/?utm_campaign
- =series_events&utm_source=feed&utm_medium=atom
+ スターズカフェ 福岡大学店)<br /><br /><h2>connpassでの事前
+ 申し込みを締め切りました（当日枠あり）</h2>\n<p>ご参
+ 加を希望される方は当日受付でお声がけください。<br>\
+ n参加できなくなった場合は、connpassでのキャンセルを
+ お願いします。</p>\n<h2>OSC福岡 終了後に大学内のカフェ
+ レストランで懇親会を開催します！</h2>\n<p>出展者、講
+ 演者、来場者の皆さんで楽しんでいただける懇親会で
+ す。お気軽にご参加ください。<br>\n★地酒、焼酎など
+ のアルコール類、持ち込み可能です！預かり冷蔵も可
+ 能<br>\n<br>\nご案内（必ずお読みください）<br>\n・ 参加
+ される方は事前申込をお願いします。<br>\n・お支払い
+ は<b>現金のみ可能</b>です（キャッシュレス決済は対応
+ していません）。<br>\n・当日15:30までにOSC受付にてお支
+ 払いください。<br>\n・都合がつかなくなった方は、速
+ やかにキャンセルをお願いします。<br></p>\n<h2>会場</h2>\
+ n<p>マスターズカフェ 福岡大学店（中央図書館棟 1F ）<b
+ r>\nOSCのイベント会場(A棟）から近くの中央図書館の建
+ 物に移動します (<a href="https://www.fukuoka-u.ac.jp/pdf/aboutus/fa
+ cilities/202606_campusmap_ja.pdf" rel="nofollow">学内マップ</a>)<br><
+ /p>\n<p><br></p>\n<h2>会費</h2>\n<ul>\n<li>一般 5\,000円（税込、
+ 領収書出ます）</li>\n<li>学生 1\,000円（税込）※支払い
+ の際、学生証を提示してください。（社会人学生は一
+ 般参加になります）<br></li>\n</ul>\n<p>※一般参加の会費
+ は学生参加費の一部負担金(約800円)が含まれます。ご理
+ 解とご協力をお願いいたします。<br>\n※学生参加が少
+ なかった場合は、他の開催の学生サポートに活用させ
+ ていただきます。</p>\n<h2>内容</h2>\n<ul>\n<li>立食形式／
+ 料理＋ドリンク（ビール他、ソフトドリンク）<br></li>\n
+ <li>飲み放題(90分)<br></li>\n</ul>\n\n<p><br></p>\n<h2>支払場所</
+ h2>\n<ul>\n<li>OSC受付にて「15:30」までにお支払いください
+ 。参加証をお渡しします。</li>\n<li>なるべくお釣りがで
+ ないようにお願いいたします。<br></li>\n<li>懇親会会場
+ では支払受付できません。</li>\n</ul>\n<h2>OSC福岡のイベ
+ ント参加登録もお願いします</h2>\n<p>OSC福岡(connpass) <a hr
+ ef="https://ospn.connpass.com/event/407897/" rel="nofollow">https://ospn.c
+ onnpass.com/event/407897/</a>\n<br>\n展示ブース一覧 <a href="https:
+ //event.ospn.jp/osc2026-fukuoka/exhibit" rel="nofollow">https://event.ospn
+ .jp/osc2026-fukuoka/exhibit</a>\n<br>\nセミナータイムテーブル \
+ n<a href="https://event.ospn.jp/osc2026-fukuoka/session" rel="nofollow">ht
+ tps://event.ospn.jp/osc2026-fukuoka/session</a></p>\n\nhttps://ospn.connpa
+ ss.com/event/407899/?utm_campaign=series_events&utm_source=feed&utm_medium
+ =atom
 URL:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261212T100000
 DTEND;TZID=Asia/Tokyo:20261212T180000
 SUMMARY:12/12 オープンソースカンファレンス2026 Fukuoka
@@ -294,43 +295,40 @@ DESCRIPTION:開催日時: 2026/12/12 10:00 ～ 18:00<br />開催場所: 福
  て・参加できる」イベントです。好きなことから始め
  て、世界レベルのプロジェクトに参加できる、そんな
  チャンスがOSSには広がっています。</p>\n<p>皆さんのご
- 参加をお待ちしております。</p>\n<h2>セミナー発表、展
- 示ブース出展者(団体)募集中です！</h2>\n<p>希望者は、
- 公式サイトの<a href="https://event.ospn.jp/osc2026-fukuoka/contact" 
- rel="nofollow">「お問い合わせフォーム」</a>にてご連絡く
- ださい。<br>\n申込ファイルをお送りいたします。<br>\n<a
-  href="https://event.ospn.jp/osc2026-fukuoka/" rel="nofollow">https://even
- t.ospn.jp/osc2026-fukuoka/</a></p>\n<p>1）団体(企業)名<br>\n2）団
- 体(企業)URL<br>\n※企業出展の場合は協賛をお願いしてお
- ります<br></p>\n\n\n<h2>開催概要</h2>\n<p><b>日時</b><br>\n12月1
- 2日(土) 10:00-18:00（展示は16:00まで）<br></p>\n<p><b>会場</b><
- br>\n福岡大学 A棟 7F<br>\n<a href="https://www.fukuoka-u.ac.jp/help/m
- ap/" rel="nofollow">アクセス</a></p>\n<p><b>OSC2026 Fukuoka公式サ
- イト</b><br>\n<a href="https://event.ospn.jp/osc2026-fukuoka/" rel="nofo
- llow">https://event.ospn.jp/osc2026-fukuoka/</a></p>\n<p><b>開催形式</
- b><br>\nリアル会場でのセミナー、展示ブース</p>\n<h1>セ
- ミナータイムテーブル</h1>\n<p>準備中</p>\n<h1>展示ブース
- </h1>\n<ul>\n<li><a href="https://event.ospn.jp/osc2026-fukuoka/exhibit" r
- el="nofollow">出展者と展示内容リスト</a></li>\n<li>展示ブー
- スの配置図(PDF)　準備中</li>\n</ul>\n<h1>OSC福岡 懇親会（
- 事前登録制）</h1>\n<p>終了後、懇親会を予定しています
- 。<br>\nご参加には以下のページでお申し込みが必要で
- す。<br>\n→<a href="https://ospn.connpass.com/event/407899/" rel="nofo
- llow">懇親会の申込ページ</a></p>\n<h1>属性アンケートご協
- 力のお願い</h1>\n<p>connpassご登録時に、年代、職種、お
- 住まいの地域、OSC参加歴、参加目的、参加コメントな
- ど簡単なアンケートへのご入力をお願いしています。
- 集計結果はイベント開催後にスポンサー、出展者にし
- 提供するとともに、イベントの運営に役立てています
- 。</p>\n\nhttps://ospn.connpass.com/event/407897/?utm_campaign=series_eve
- nts&utm_source=feed&utm_medium=atom
+ 参加をお待ちしております。</p>\n\n\n\n<h2>開催概要</h2>\n
+ <p><b>日時</b><br>\n12月12日(土) 10:00-18:00（展示は16:00まで
+ ）<br></p>\n<p><b>会場</b><br>\n福岡大学 A棟 7F<br>\n<a href="http
+ s://www.fukuoka-u.ac.jp/help/map/" rel="nofollow">アクセス</a></p>\n<p
+ ><b>OSC2026 Fukuoka公式サイト</b><br>\n<a href="https://event.ospn.jp
+ /osc2026-fukuoka/" rel="nofollow">https://event.ospn.jp/osc2026-fukuoka/</
+ a></p>\n<p><b>開催形式</b><br>\nリアル会場でのセミナー、
+ 展示ブース</p>\n<h1>セミナータイムテーブル</h1>\n<p><a hre
+ f="https://event.ospn.jp/osc2026-fukuoka/session" rel="nofollow">https://e
+ vent.ospn.jp/osc2026-fukuoka/session</a></p>\n<h1>展示ブース</h1>\n<u
+ l>\n<li><a href="https://event.ospn.jp/osc2026-fukuoka/exhibit" rel="nofol
+ low">出展者と展示内容リスト</a></li>\n<li>展示ブースの配
+ 置図(PDF)<br>\n<a href="https://event.ospn.jp/files/booth_layout/26fukuo
+ ka_715.pdf" rel="nofollow">715教室</a><br>\n<a href="https://event.ospn.
+ jp/files/booth_layout/26fukuoka_716.pdf" rel="nofollow">716教室</a></li>
+ \n</ul>\n<h1>OSC福岡 懇親会（当日参加枠あります）</h1>\n<p
+ >終了後、懇親会を予定しています。<br>\nご参加には以
+ 下のページでお申し込みが必要です。<br>\n→<a href="https
+ ://ospn.connpass.com/event/407899/" rel="nofollow">懇親会の申込ペ
+ ージ</a></p>\n<h1>属性アンケートご協力のお願い</h1>\n<p>co
+ nnpassご登録時に、年代、職種、お住まいの地域、OSC参
+ 加歴、参加目的、参加コメントなど簡単なアンケート
+ へのご入力をお願いしています。集計結果はイベント
+ 開催後にスポンサー、出展者にし提供するとともに、
+ イベントの運営に役立てています。</p>\n\nhttps://ospn.connp
+ ass.com/event/407897/?utm_campaign=series_events&utm_source=feed&utm_mediu
+ m=atom
 URL:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T170000
 SUMMARY:12/5 Open Source Conference 2026 Okinawa
@@ -446,7 +444,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/405290/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261122T190000
 DTEND;TZID=Asia/Tokyo:20261122T220000
 SUMMARY:2026/11/22 OSC2026 Yamaguchi 懇親会
@@ -492,7 +490,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261122T104500
 DTEND;TZID=Asia/Tokyo:20261122T170000
 SUMMARY:2026/11/22 Open Source Conference 2026 Yamaguchi
@@ -1074,7 +1072,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/403624/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261209T105825Z
+DTSTAMP:20261210T141124Z
 DTSTART;TZID=Asia/Tokyo:20261017T173000
 DTEND;TZID=Asia/Tokyo:20261017T193000
 SUMMARY:10/17 OSC東京Fall（浅草） 懇親会
