@@ -15,9 +15,49 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:https://ospn.connpass.com/event/416422/?utm_campaign=series_events&utm_
+ source=feed&utm_medium=atom
+DTSTAMP:20261216T113818Z
+DTSTART;TZID=Asia/Tokyo:20261226T130000
+DTEND;TZID=Asia/Tokyo:20261226T190000
+SUMMARY:12/26 OSPN忘年会＆オープンソースフォーラム2026
+DESCRIPTION:開催日時: 2026/12/26 13:00 ～ 19:00<br />開催場所: 東
+ 京都渋谷区渋谷1-8-1（第3西青山ビル 8F）<br /><br /><h1>2026
+ 年の忘年会です</h1>\n<p>2026年もOSCは完全に現地開催に戻
+ り、様々な地域で沢山の方に参加していただきました
+ 。久しぶりの仙台開催が復活しました。</p>\n<p>この1年
+ をふり返り、そして来る2027年も頑張って活動を行って
+ いくために忘年会を開催します。</p>\n<p>年末のお忙し
+ い時期かと思いますが、よろしくご参集ください。</p>\
+ n<h1>開催概要</h1>\n<p>日時：2026年12月26日(土) 13時〜19時
+ （適当に来て、適当に帰るスタイルで）<br>\n会場：株
+ 式会社びぎねっと 渋谷オフィス<br>\n東京都渋谷区渋谷1
+ -8-1 第3西青山ビル8F<br>\n会費：無料（食べ物、飲み物は
+ ご自身でご用意ください）<br></p>\n<p>主催：OSPN 宴会班  
+ <a href="https://ospn.jp/" rel="nofollow">https://ospn.jp/</a> <br></p>\n<
+ h1>開催ルール</h1>\n<p>完全持ち寄り飲み会です。</p>\n<p>
+ 自分が食べられる分の食べ物、飲めるだけの飲み物を
+ 持ってきてください。お弁当を一人で食べるもOK、適当
+ にシェアするのもOKです。処分が大変なので、汁もの、
+ 生ごみが出るものは避けてください。余った場合に持
+ ち帰れるもの推奨です。</p>\n<h2>LTやるよ</h2>\n<p>適当な
+ タイミングでLT大会にしますので、各人ネタをご用意く
+ ださい。1ネタ5分でお願いします。複数ネタはOKですが
+ 、2本目以降はLTが一巡した後でお願いします。</p>\n<p>
+ テーマは「私の2026年」です。ふり返るもよし、なにか
+ 最近のトピックについてでも構いません。</p>\n<h2>Slack
+ 入ってね</h2>\n<p>開催まで、あるいは開催中、開催後の
+ 話はSlackでやってますので、なんかあればSlackまで。</p>
+ \n<p><a href="https://bit.ly/ospn_slack" rel="nofollow">https://bit.ly/osp
+ n_slack</a></p>\n\nhttps://ospn.connpass.com/event/416422/?utm_campaign=se
+ ries_events&utm_source=feed&utm_medium=atom
+URL:https://ospn.connpass.com/event/416422/?utm_campaign=series_events&utm_
+ source=feed&utm_medium=atom
+END:VEVENT
+BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/414883/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261204T115929
 DTEND;TZID=Asia/Tokyo:20261204T125929
 SUMMARY:オープンソースカンファレンス2027 Tokyo/Spring
@@ -85,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/413782/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261204T180000
 DTEND;TZID=Asia/Tokyo:20261204T210000
 SUMMARY:12/4 OSC2026沖縄 前夜祭
@@ -118,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20270130T100000
 DTEND;TZID=Asia/Tokyo:20270130T180000
 SUMMARY:1/30 オープンソースカンファレンス2027 Osaka
@@ -179,7 +219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412354/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T203000
 SUMMARY:1/30 OSC大阪 懇親会
@@ -217,7 +257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261212T180000
 DTEND;TZID=Asia/Tokyo:20261212T200000
 SUMMARY:12/12 OSC福岡 懇親会
@@ -271,7 +311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261212T100000
 DTEND;TZID=Asia/Tokyo:20261212T180000
 SUMMARY:12/12 オープンソースカンファレンス2026 Fukuoka
@@ -331,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T170000
 SUMMARY:12/5 Open Source Conference 2026 Okinawa
@@ -447,7 +487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/405290/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261122T190000
 DTEND;TZID=Asia/Tokyo:20261122T220000
 SUMMARY:2026/11/22 OSC2026 Yamaguchi 懇親会
@@ -493,7 +533,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
+DTSTAMP:20261216T113818Z
 DTSTART;TZID=Asia/Tokyo:20261122T104500
 DTEND;TZID=Asia/Tokyo:20261122T170000
 SUMMARY:2026/11/22 Open Source Conference 2026 Yamaguchi
@@ -1070,56 +1110,6 @@ DESCRIPTION:開催日時: 2026/11/22 10:45 ～ 17:00<br />開催場所: 山
  .connpass.com/event/398565/?utm_campaign=series_events&utm_source=feed&utm
  _medium=atom
 URL:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
- source=feed&utm_medium=atom
-END:VEVENT
-BEGIN:VEVENT
-UID:https://ospn.connpass.com/event/403624/?utm_campaign=series_events&utm_
- source=feed&utm_medium=atom
-DTSTAMP:20261215T192033Z
-DTSTART;TZID=Asia/Tokyo:20261017T173000
-DTEND;TZID=Asia/Tokyo:20261017T193000
-SUMMARY:10/17 OSC東京Fall（浅草） 懇親会
-DESCRIPTION:開催日時: 2026/10/17 17:30 ～ 19:30<br />開催場所: 東
- 京都台東区浅草2-5-10 ケ－イ－浅草ビル1F<br /><br /><h2>当
- 日の参加希望は、OSC会場の懇親会受付まで</h2>\n<p>10月16
- 日(金)15:00に、事前申込の受付を閉じました。</p>\n<p>・
- キャンセル待ちでお申し込みいただいた方、繰り上げ
- しましたのでご参加いただけます。<br>\n・当日参加希
- 望の方もご参加枠ございますので、OSC受付にお越しく
- ださい。</p>\n\n\n<h2>OSC東京Fall 終了後に懇親会を開催し
- ます！</h2>\n<p>出展者、来場者、関係者を交えての楽し
- い懇親会です。お気軽にご参加ください。<br><br>\nご案
- 内（必ずお読みください）<br>\n・ 参加される方は事前
- 申込をお願いします。<br>\n・お支払いは<b>現金のみ可
- 能</b>です（キャッシュレス決済は対応していません）
- 。<br>\n・当日15:00までにOSC受付にてお支払いください。
- <br>\n・都合がつかなくなった方は、速やかにキャンセ
- ルをお願いします。<br></p>\n<h2>会場</h2>\n<p><a href="https://
- r.gnavi.co.jp/a904426/" rel="nofollow">寿司と居酒屋「魚民」 浅
- 草奥山おまいりまち店</a><br>\n会場から徒歩8分<br>\n<a hre
- f="https://r.gnavi.co.jp/a904426/map/" rel="nofollow">ぐるなびMAP</a><
- /p>\n<p><br></p>\n<h2>会費</h2>\n<ul>\n<li>一般 学生サポート付
- き 5\,000円（税込、領収書出ます）※</li>\n<li>一般 4\,000
- 円（税込、領収書出ます）</li>\n<li>学生 2\,000円（税込
- ）※支払いの際、学生証を提示してください。（社会
- 人学生は一般参加になります）<br>\n ※学生サポートは
- 当日の学生スタッフの参加分のサポート、今後の開催
- の学生参加分にも活用させていただきます。ご協力あ
- りがとうございます。</li>\n</ul>\n<h2>内容</h2>\n<p>コース
- 料理＋2時間飲み放題<br></p>\n<h2>支払場所</h2>\n<ul>\n<li>OSC
- 受付にて「15:00」までにお支払いください。参加証をお
- 渡しします。</li>\n<li>なるべくお釣りがでないようにお
- 願いいたします。<br></li>\n<li>懇親会会場では支払受付
- できません。</li>\n<li>15:00までにお支払いができない場
- 合は、事前にメールにてお知らせください（osc2026@begi.n
- et)</li>\n</ul>\n<h2>OSC東京Fallのイベント参加登録もお願い
- します</h2>\n<p>OSC東京Fall(connpass)<br>\n<a href="https://ospn.conn
- pass.com/event/399105/" rel="nofollow">https://ospn.connpass.com/event/399
- 105/</a>\n<br>\n展示ブース一覧<br>\n<a href="https://event.ospn.jp/
- osc2026-fall/exhibit" rel="nofollow">https://event.ospn.jp/osc2026-fall/ex
- hibit</a></p>\n\nhttps://ospn.connpass.com/event/403624/?utm_campaign=seri
- es_events&utm_source=feed&utm_medium=atom
-URL:https://ospn.connpass.com/event/403624/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 END:VCALENDAR
