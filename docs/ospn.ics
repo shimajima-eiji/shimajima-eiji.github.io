@@ -17,47 +17,52 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/416422/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261226T130000
 DTEND;TZID=Asia/Tokyo:20261226T190000
 SUMMARY:12/26 OSPN忘年会＆オープンソースフォーラム2026
 DESCRIPTION:開催日時: 2026/12/26 13:00 ～ 19:00<br />開催場所: 東
- 京都渋谷区渋谷1-8-1（第3西青山ビル 8F）<br /><br /><h1>2026
- 年の忘年会です</h1>\n<p>2026年もOSCは完全に現地開催に戻
- り、様々な地域で沢山の方に参加していただきました
- 。久しぶりの仙台開催が復活しました。</p>\n<p>この1年
- をふり返り、そして来る2027年も頑張って活動を行って
- いくために忘年会を開催します。</p>\n<p>年末のお忙し
- い時期かと思いますが、よろしくご参集ください。</p>\
- n<h1>開催概要</h1>\n<p>日時：2026年12月26日(土) 13時〜19時
- （適当に来て、適当に帰るスタイルで）<br>\n会場：株
- 式会社びぎねっと 渋谷オフィス<br>\n東京都渋谷区渋谷1
- -8-1 第3西青山ビル8F<br>\n会費：無料（食べ物、飲み物は
- ご自身でご用意ください）<br></p>\n<p>主催：OSPN 宴会班  
- <a href="https://ospn.jp/" rel="nofollow">https://ospn.jp/</a> <br></p>\n<
- h1>開催ルール</h1>\n<p>完全持ち寄り飲み会です。</p>\n<p>
- 自分が食べられる分の食べ物、飲めるだけの飲み物を
- 持ってきてください。お弁当を一人で食べるもOK、適当
- にシェアするのもOKです。処分が大変なので、汁もの、
- 生ごみが出るものは避けてください。余った場合に持
- ち帰れるもの推奨です。</p>\n<h2>LTやるよ</h2>\n<p>適当な
- タイミングでLT大会にしますので、各人ネタをご用意く
- ださい。1ネタ5分でお願いします。複数ネタはOKですが
- 、2本目以降はLTが一巡した後でお願いします。</p>\n<p>
- テーマは「私の2026年」です。ふり返るもよし、なにか
- 最近のトピックについてでも構いません。</p>\n<h2>Slack
- 入ってね</h2>\n<p>開催まで、あるいは開催中、開催後の
- 話はSlackでやってますので、なんかあればSlackまで。</p>
- \n<p><a href="https://bit.ly/ospn_slack" rel="nofollow">https://bit.ly/osp
- n_slack</a></p>\n\nhttps://ospn.connpass.com/event/416422/?utm_campaign=se
- ries_events&utm_source=feed&utm_medium=atom
+ 京都渋谷区渋谷1-8-1（第3西青山ビル 8F）<br /><br /><h1>そ
+ ろそろ限界です</h1>\n<p>会場は単なるオフィスなので、
+ キャパシティ的にそろそろ限界です。</p>\n<p>12月22日(火
+ ) 17時段階で32名で、一旦ここで締め切らせていただき
+ ます。</p>\n<p>すでにオーバーコミットメント状態なの
+ で、キャンセルが出ても空きは埋めない方向です。</p>\
+ n<h1>2026年の忘年会です</h1>\n<p>2026年もOSCは完全に現地開
+ 催に戻り、様々な地域で沢山の方に参加していただき
+ ました。久しぶりの仙台開催が復活しました。</p>\n<p>
+ この1年をふり返り、そして来る2027年も頑張って活動を
+ 行っていくために忘年会を開催します。</p>\n<p>年末の
+ お忙しい時期かと思いますが、よろしくご参集くださ
+ い。</p>\n<h1>開催概要</h1>\n<p>日時：2026年12月26日(土) 13
+ 時〜19時（適当に来て、適当に帰るスタイルで）<br>\n会
+ 場：株式会社びぎねっと 渋谷オフィス<br>\n東京都渋谷
+ 区渋谷1-8-1 第3西青山ビル8F<br>\n会費：無料（食べ物、
+ 飲み物はご自身でご用意ください）<br></p>\n<p>主催：OSPN
+  宴会班  <a href="https://ospn.jp/" rel="nofollow">https://ospn.jp/</a>
+  <br></p>\n<h1>開催ルール</h1>\n<p>完全持ち寄り飲み会です
+ 。</p>\n<p>自分が食べられる分の食べ物、飲めるだけの
+ 飲み物を持ってきてください。お弁当を一人で食べる
+ もOK、適当にシェアするのもOKです。処分が大変なので
+ 、汁もの、生ごみが出るものは避けてください。余っ
+ た場合に持ち帰れるもの推奨です。</p>\n<h2>LTやるよ</h2>
+ \n<p>適当なタイミングでLT大会にしますので、各人ネタ
+ をご用意ください。1ネタ5分でお願いします。複数ネタ
+ はOKですが、2本目以降はLTが一巡した後でお願いします
+ 。</p>\n<p>テーマは「私の2026年」です。ふり返るもよし
+ 、なにか最近のトピックについてでも構いません。</p>\
+ n<h2>Slack入ってね</h2>\n<p>開催まで、あるいは開催中、開
+ 催後の話はSlackでやってますので、なんかあればSlackま
+ で。</p>\n<p><a href="https://bit.ly/ospn_slack" rel="nofollow">https://
+ bit.ly/ospn_slack</a></p>\n\nhttps://ospn.connpass.com/event/416422/?utm_c
+ ampaign=series_events&utm_source=feed&utm_medium=atom
 URL:https://ospn.connpass.com/event/416422/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/414883/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261204T115929
 DTEND;TZID=Asia/Tokyo:20261204T125929
 SUMMARY:オープンソースカンファレンス2027 Tokyo/Spring
@@ -125,7 +130,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/413782/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261204T180000
 DTEND;TZID=Asia/Tokyo:20261204T210000
 SUMMARY:12/4 OSC2026沖縄 前夜祭
@@ -158,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20270130T100000
 DTEND;TZID=Asia/Tokyo:20270130T180000
 SUMMARY:1/30 オープンソースカンファレンス2027 Osaka
@@ -219,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412354/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T203000
 SUMMARY:1/30 OSC大阪 懇親会
@@ -257,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261212T180000
 DTEND;TZID=Asia/Tokyo:20261212T200000
 SUMMARY:12/12 OSC福岡 懇親会
@@ -311,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261212T100000
 DTEND;TZID=Asia/Tokyo:20261212T180000
 SUMMARY:12/12 オープンソースカンファレンス2026 Fukuoka
@@ -371,7 +376,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T170000
 SUMMARY:12/5 Open Source Conference 2026 Okinawa
@@ -478,7 +483,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/405290/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261122T190000
 DTEND;TZID=Asia/Tokyo:20261122T220000
 SUMMARY:2026/11/22 OSC2026 Yamaguchi 懇親会
@@ -524,7 +529,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261222T062649Z
+DTSTAMP:20261223T054509Z
 DTSTART;TZID=Asia/Tokyo:20261122T104500
 DTEND;TZID=Asia/Tokyo:20261122T170000
 SUMMARY:2026/11/22 Open Source Conference 2026 Yamaguchi
