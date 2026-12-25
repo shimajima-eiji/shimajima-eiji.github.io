@@ -17,7 +17,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/416422/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261226T130000
 DTEND;TZID=Asia/Tokyo:20261226T190000
 SUMMARY:12/26 OSPN忘年会＆オープンソースフォーラム2026
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/414883/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261204T115929
 DTEND;TZID=Asia/Tokyo:20261204T125929
 SUMMARY:オープンソースカンファレンス2027 Tokyo/Spring
@@ -130,7 +130,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/413782/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261204T180000
 DTEND;TZID=Asia/Tokyo:20261204T210000
 SUMMARY:12/4 OSC2026沖縄 前夜祭
@@ -163,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20270130T100000
 DTEND;TZID=Asia/Tokyo:20270130T180000
 SUMMARY:1/30 オープンソースカンファレンス2027 Osaka
@@ -187,44 +187,38 @@ DESCRIPTION:開催日時: 2027/01/30 10:00 ～ 18:00<br />開催場所: 大
  て・参加できる」イベントです。好きなことから始め
  て、世界レベルのプロジェクトに参加できる、そんな
  チャンスがOSSには広がっています。</p>\n<p>皆さんのご
- 参加をお待ちしております。</p>\n<h2>セミナー発表、展
- 示ブース出展者(団体)募集中です！</h2>\n<p>希望者は、
- 公式サイトの<a href="https://event.ospn.jp/osc2027-osaka/contact" re
- l="nofollow">「お問い合わせフォーム」</a>にてご連絡くだ
- さい。<br>\n申込ファイルをお送りいたします。<br>\n<a hr
- ef="https://event.ospn.jp/osc2027-osaka/" rel="nofollow">https://event.osp
- n.jp/osc2027-osaka/</a></p>\n<p>1）団体(企業)名<br>\n2）団体(企
- 業)URL<br>\n※企業出展の場合は協賛をお願いしておりま
- す<br></p>\n\n\n<h2>開催概要</h2>\n<p><b>日時</b><br>\n1月30日(
- 土) 10:00-17:45（展示は16:00まで）<br></p>\n<p><b>会場</b><br>\n
- 大阪産業創造館 [受付は3F]<br>\n<a href="https://www.sansokan.jp/
- map/" rel="nofollow">アクセス</a> (堺筋本町駅から徒歩5分)</p
- >\n<p><b>OSC2027 Osaka公式サイト</b><br>\n<a href="https://event.ospn
- .jp/osc2027-osaka/" rel="nofollow">https://event.ospn.jp/osc2027-osaka/</a
- ></p>\n<p><b>開催形式</b><br>\nリアル会場でのセミナー、展
- 示ブース</p>\n<h1>セミナータイムテーブル</h1>\n<p>準備中
- </p>\n<h1>展示ブース</h1>\n<ul>\n<li><a href="https://event.ospn.jp/o
- sc2027-osaka/exhibit" rel="nofollow">出展者と展示内容リスト</a>
- </li>\n<li>[展示ブースの配置図(PDF)（3Fマーケットプラザ
- ）準備中</li>\n<li>展示ブースの配置図(PDF)（4Fイベント
- ホール）準備中</li>\n</ul>\n<h1>懇親会のご案内</h1>\n<p>終
- 了後、懇親会が予定されています。<br>\n申し込みペー
- ジ<br>\n<a href="https://ospn.connpass.com/event/412354/" rel="nofollow">
- https://ospn.connpass.com/event/412354/</a></p>\n<h1>属性アンケート
- ご協力のお願い</h1>\n<p>connpassご登録時に、年代、職種
- 、お住まいの地域、OSC参加歴、参加目的、参加コメン
- トなど簡単なアンケートへのご入力をお願いしていま
- す。集計結果はイベント開催後にスポンサー、出展者
- にし提供するとともに、イベントの運営に役立ててい
- ます。</p>\n\nhttps://ospn.connpass.com/event/412239/?utm_campaign=seri
- es_events&utm_source=feed&utm_medium=atom
+ 参加をお待ちしております。</p>\n\n\n\n\n<h2>開催概要</h2>
+ \n<p><b>日時</b><br>\n1月30日(土) 10:00-17:45（展示は16:00まで
+ ）<br></p>\n<p><b>会場</b><br>\n大阪産業創造館 [受付は3F]<br>
+ \n<a href="https://www.sansokan.jp/map/" rel="nofollow">アクセス</a> (
+ 堺筋本町駅から徒歩5分)</p>\n<p><b>OSC2027 Osaka公式サイト</
+ b><br>\n<a href="https://event.ospn.jp/osc2027-osaka/" rel="nofollow">http
+ s://event.ospn.jp/osc2027-osaka/</a></p>\n<p><b>開催形式</b><br>\nリ
+ アル会場でのセミナー、展示ブース</p>\n<h1>セミナータ
+ イムテーブル</h1>\n<p><a href="https://event.ospn.jp/osc2027-osaka/s
+ ession" rel="nofollow">https://event.ospn.jp/osc2027-osaka/session</a></p>
+ \n<h1>展示ブース</h1>\n<ul>\n<li><a href="https://event.ospn.jp/osc20
+ 27-osaka/exhibit" rel="nofollow">出展者と展示内容リスト</a></li
+ >\n<li>[展示ブースの配置図(PDF)（3Fマーケットプラザ）
+ 準備中</li>\n<li>展示ブースの配置図(PDF)（4Fイベントホ
+ ール）準備中</li>\n</ul>\n<h1>懇親会のご案内</h1>\n<p>終了
+ 後、懇親会が予定されています。<br>\n申し込みページ<b
+ r>\n<a href="https://ospn.connpass.com/event/412354/" rel="nofollow">https
+ ://ospn.connpass.com/event/412354/</a></p>\n<h1>属性アンケートご
+ 協力のお願い</h1>\n<p>connpassご登録時に、年代、職種、
+ お住まいの地域、OSC参加歴、参加目的、参加コメント
+ など簡単なアンケートへのご入力をお願いしています
+ 。集計結果はイベント開催後にスポンサー、出展者に
+ し提供するとともに、イベントの運営に役立てていま
+ す。</p>\n\nhttps://ospn.connpass.com/event/412239/?utm_campaign=series_
+ events&utm_source=feed&utm_medium=atom
 URL:https://ospn.connpass.com/event/412239/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
 END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/412354/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20270130T183000
 DTEND;TZID=Asia/Tokyo:20270130T203000
 SUMMARY:1/30 OSC大阪 懇親会
@@ -262,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407899/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261212T180000
 DTEND;TZID=Asia/Tokyo:20261212T200000
 SUMMARY:12/12 OSC福岡 懇親会
@@ -316,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/407897/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261212T100000
 DTEND;TZID=Asia/Tokyo:20261212T180000
 SUMMARY:12/12 オープンソースカンファレンス2026 Fukuoka
@@ -376,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/406506/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T170000
 SUMMARY:12/5 Open Source Conference 2026 Okinawa
@@ -483,7 +477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/405290/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261122T190000
 DTEND;TZID=Asia/Tokyo:20261122T220000
 SUMMARY:2026/11/22 OSC2026 Yamaguchi 懇親会
@@ -529,7 +523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://ospn.connpass.com/event/398565/?utm_campaign=series_events&utm_
  source=feed&utm_medium=atom
-DTSTAMP:20261224T054816Z
+DTSTAMP:20261225T053914Z
 DTSTART;TZID=Asia/Tokyo:20261122T104500
 DTEND;TZID=Asia/Tokyo:20261122T170000
 SUMMARY:2026/11/22 Open Source Conference 2026 Yamaguchi
